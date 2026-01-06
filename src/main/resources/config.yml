@@ -1,0 +1,4 @@
+language: "en" # Active language: en, de, es, fr, it, ja, ko, pt_br, ru, zh_cn
+restart-time: "08:30" # Time in 24hr format when the server will restart
+
+sound: "BLOCK_NOTE_BLOCK_PLING"

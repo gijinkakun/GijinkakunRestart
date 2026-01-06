@@ -1,0 +1,32 @@
+messages:
+  warning_30:
+    title: "30 мин до рестарта"
+    subtitle: "Сервер скоро перезапустится"
+    color: "#FF5555"
+  warning_15:
+    title: "15 мин до рестарта"
+    subtitle: "Сервер скоро перезапустится"
+    color: "#FFAA00"
+  warning_10:
+    title: "10 мин до рестарта"
+    subtitle: "Сервер скоро перезапустится"
+    color: "#FFAA00"
+  warning_5:
+    title: "5 мин до рестарта"
+    subtitle: "Сервер скоро перезапустится"
+    color: "#FFAA00"
+  warning_1:
+    title: "1 мин до рестарта"
+    subtitle: "Сервер скоро перезапустится"
+    color: "#FF5555"
+  countdown:
+    title: "%seconds% секунд"
+    subtitle: "До перезапуска"
+    color: "#FF5555"
+  restart:
+    title: "Перезапуск сервера"
+    subtitle: "Подключитесь чуть позже."
+    color: "#FF0000"
+  forced_restart:
+    text: "Перезапуск запланирован через %minutes% минут."
+    color: "#FF5555"

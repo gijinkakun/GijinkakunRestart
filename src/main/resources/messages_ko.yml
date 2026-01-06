@@ -1,0 +1,32 @@
+messages:
+  warning_30:
+    title: "재시작 30분 전"
+    subtitle: "서버 재시작 예정"
+    color: "#FF5555"
+  warning_15:
+    title: "재시작 15분 전"
+    subtitle: "서버 재시작 예정"
+    color: "#FFAA00"
+  warning_10:
+    title: "재시작 10분 전"
+    subtitle: "서버 재시작 예정"
+    color: "#FFAA00"
+  warning_5:
+    title: "재시작 5분 전"
+    subtitle: "서버 재시작 예정"
+    color: "#FFAA00"
+  warning_1:
+    title: "재시작 1분 전"
+    subtitle: "서버 재시작 예정"
+    color: "#FF5555"
+  countdown:
+    title: "%seconds%초 전"
+    subtitle: "재시작"
+    color: "#FF5555"
+  restart:
+    title: "서버 재시작"
+    subtitle: "잠시 후 다시 접속해주세요."
+    color: "#FF0000"
+  forced_restart:
+    text: "재시작이 %minutes%분 후로 예약되었습니다."
+    color: "#FF5555"

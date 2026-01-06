@@ -1,0 +1,20 @@
+name: GijinkakunRestart
+main: com.GijinkakunRestart.GijinkakunRestart
+version: ${version}
+api-version: 1.21.1
+description: ${description}
+author: Christopher Satterthwaite
+
+commands:
+  gijinkakunrestart:
+    description: Commands to manage and view server restarts.
+    usage: /gijinkakunrestart [30|15|10|5|1|time]
+    aliases: [restart]
+
+permissions:
+  gijinkakunrestart.use:
+    description: Allows the use of the gijinkakunrestart command to manage restarts
+    default: op
+  gijinkakunrestart.time:
+    description: Allows the use of the gijinkakunrestart time command to view restart time
+    default: true

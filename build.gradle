@@ -1,0 +1,69 @@
+plugins {
+    id 'java'
+}
+
+group = 'com.gijinkakunrestart'
+version = '1.0.0'
+description = 'GijinkakunRestart allows server administrators to configure a single daily restart time. The server will automatically restart once per day at that set time, helping maintain performance without a complex setup.'
+
+ext {
+    paperApiVersion = '1.21.1-R0.1-SNAPSHOT'
+}
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(21)
+    }
+}
+
+repositories {
+    mavenCentral()
+    maven {
+        name = 'paper'
+        url = uri('https://repo.papermc.io/repository/maven-public/')
+    }
+    maven {
+        name = 'luckperms'
+        url = uri('https://repo.lucko.me/')
+    }
+}
+
+dependencies {
+    compileOnly "io.papermc.paper:paper-api:${paperApiVersion}"
+    compileOnly 'net.luckperms:api:5.4'
+    compileOnly 'net.kyori:adventure-api:4.17.0'
+    compileOnly 'net.kyori:adventure-text-serializer-legacy:4.17.0'
+    testImplementation "io.papermc.paper:paper-api:${paperApiVersion}"
+    testImplementation 'com.github.seeseemelk:MockBukkit-v1.21:3.133.2'
+    testImplementation 'org.junit.jupiter:junit-jupiter:5.10.2'
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.release = 21
+}
+
+tasks.test {
+    useJUnitPlatform()
+}
+
+tasks.jar {
+    manifest {
+        attributes(
+                'Implementation-Title': project.name,
+                'Implementation-Version': project.version,
+                'Main-Class': 'com.GijinkakunRestart.GijinkakunRestart'
+        )
+    }
+}
+
+tasks.processResources {
+    filteringCharset = 'UTF-8'
+    filesMatching('plugin.yml') {
+        expand(
+                name: project.name,
+                version: project.version,
+                description: project.description
+        )
+    }
+}

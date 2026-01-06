@@ -1,0 +1,26 @@
+# Gradle
+.gradle/
+build/
+target/
+
+# IDEs and editors
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# Build artifacts
+out/
+*.class
+*.jar
+*.war
+*.ear
+!gradle/wrapper/gradle-wrapper.jar
+
+# Logs and OS files
+*.log
+.DS_Store
+.project
+.classpath
+.settings/
